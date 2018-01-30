@@ -48,7 +48,7 @@ Just call the necessary method from a controller as follows:
 
 where _table_ must be replaced by the table in question & _crud_ by the chosen method.
 
-## IV - See
+## IV - View
 
 ### 1 / Twig
 
