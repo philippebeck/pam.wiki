@@ -12,7 +12,7 @@ Copy into _your project folder_ all the contents of the file:
 
 Always in _your project folder_, type in the terminal:
 
-`dump-autoload composer`
+`composer dump-autoload`
 
 ## II - MVC
 
