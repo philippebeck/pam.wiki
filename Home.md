@@ -4,7 +4,7 @@
 
 Open a terminal, go to _your project folder_, and type:
 
-`composer require pjs/pam`
+`$ composer require pjs/pam`
 
 Copy into _your project folder_ all the contents of the file:
 
@@ -12,7 +12,7 @@ Copy into _your project folder_ all the contents of the file:
 
 Always in _your project folder_, type in the terminal:
 
-`composer dump-autoload`
+`$ composer dump-autoload`
 
 ## II - MVC
 
