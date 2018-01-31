@@ -1,4 +1,4 @@
-# Pam's documentation
+# Documentation
 
 ## I - Installation
 
