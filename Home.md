@@ -6,7 +6,7 @@ Open a terminal, go to _your project folder_, and type:
 
 `$ composer require pjs/pam`
 
-Copy into _your project folder_ all the contents of the file:
+Copy into _your project folder_ all the contents of the folder:
 
 `yourProject/vendor/pjs/pam/Project`
 
