@@ -32,7 +32,7 @@ To use them, one must first create a class inheriting the abstract class **Model
 
 This class must be named & classified in the **ModelFactory** class:
 
-`yourProject / src / Model / tableModel.php`
+`yourProject/src/Model/tableModel.php`
 
 where _table_ must be replaced by the name of the table in question.
 
@@ -44,7 +44,7 @@ The content of this class can be kept to a minimum:
 
 Just call the necessary method from a controller as follows:
 
-`ModelFactory :: get ('table') -> crud ();`
+`ModelFactory::get('table')->crud();`
 
 where _table_ must be replaced by the table in question & _crud_ by the chosen method.
 
