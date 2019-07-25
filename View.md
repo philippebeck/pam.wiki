@@ -4,7 +4,7 @@
 
 The use of Twig presses a conference of its documentation
 
-## 2 / Twig_Extension
+## 2 / TwigExtension
 
 Extensions of Twig define additional functions within the view.
 
