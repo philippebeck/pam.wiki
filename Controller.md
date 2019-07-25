@@ -18,7 +18,7 @@ where _page_ must be replaced by the name of the page in question.
 
 The **Action** of a Controller must be named in the **FrontController** class:
 
-`Public Service IndexAction () {}`
+`IndexAction () {}`
 
 **index** can be replaced by the name of a CRUD operation if necessary.
 
