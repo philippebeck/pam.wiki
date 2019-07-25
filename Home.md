@@ -22,9 +22,9 @@ Always in _your project folder_, type in the terminal:
 
 ### 1 / Available methods
 
-The static **get()** method of the **ModelFactory** class is used to obtain a connection to the database.
+The static **getModel()** method of the **ModelFactory** class is used to obtain the model of a specific table.
 
-And **list(), create(), read(), update(), delete()** methods of the abstract class **Model** are used to perform _CRUD_ operations.
+And **listData(), createData(), readData(), updateData() & deleteData()** methods of the abstract class **Model** are used to perform _CRUD_ operations.
 
 To use them, one must first create a class inheriting the abstract class **Model**.
 
@@ -32,9 +32,9 @@ To use them, one must first create a class inheriting the abstract class **Model
 
 This class must be named & classified in the **ModelFactory** class:
 
-`yourProject/src/Model/tableModel.php`
+`yourProject/src/Model/*table*Model.php`
 
-where _table_ must be replaced by the name of the table in question.
+where *table* must be replaced by the name of the table in question.
 
 The content of this class can be kept to a minimum:
 
@@ -44,9 +44,9 @@ The content of this class can be kept to a minimum:
 
 Just call the necessary method from a controller as follows:
 
-`ModelFactory::get('table')->crud();`
+`ModelFactory::getModel('*table*')->*crud*Data();`
 
-where _table_ must be replaced by the table in question & _crud_ by the chosen method.
+where *table* must be replaced by the table in question & *crud* by the chosen method.
 
 ## IV - View
 
@@ -54,22 +54,36 @@ where _table_ must be replaced by the table in question & _crud_ by the chosen m
 
 The use of Twig presses a conference of its documentation
 
-### 2 / Pam_Twig_Extension
 
-This is an extension of Twig to define additional functions within the framework.
+### 2 / Twig_Extension
 
-These functions are 9 in number:
-url ()
-isLogged ()
-user ID ()
-Username()
-userImage ()
-userEmail ()
-hasAlert ()
-readType ()
-read the message ()
+Extensions of Twig define additional functions within the view.
 
-### 3 / App_Twig_Extension
+These extensions are 3 :
+* ControllerTwigExtension
+* CookieTwigExtension
+* SessionTwigExtension
+
+### 3 / ControllerTwigExtension
+
+The only method available for the moment is :
+* url()
+
+### 4 / CookieTwigExtension
+
+The avalaible methodes are :
+* getCookieArray()
+* getCookieVar($var)
+* hasAlert()
+* readAlert()
+
+### 4 / SessionTwigExtension
+
+The avalaible methodes are :
+* isLogged()
+* getSessionArray()
+* getUserArray()
+* getUserVar($var)
 
 This is an _extension_ of **Twig** to define the additional functions in each project.
 
@@ -77,7 +91,7 @@ This is an _extension_ of **Twig** to define the additional functions in each pr
 
 ### 1 / Available methods
 
-The methods **url(), redirect(), render(), upload()** of the abstract class **Controller** to manage the _transfers of pages and files_.
+The methods **url(), redirect() & render()** of the abstract class **Controller** to manage the _transfers of pages and files_.
 
 To use them, you have to start by creating a class inheriting from the abstract class **Controller**.
 
@@ -96,3 +110,12 @@ The **Action** of a Controller must be named in the **FrontController** class:
 `Public Service IndexAction () {}`
 
 **index** can be replaced by the name of a CRUD operation if necessary.
+
+### 4 / The Superglobal Controllers
+
+5 controllers manage Superglobals :
+* CookieController
+* FilesController
+* GetController
+* PostController
+* SessionController
