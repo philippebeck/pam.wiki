@@ -96,29 +96,3 @@ The **Action** of a Controller must be named in the **FrontController** class:
 `Public Service IndexAction () {}`
 
 **index** can be replaced by the name of a CRUD operation if necessary.
-
-## VI - Helper
-
-### 1 / The Sessions
-
-The class has many _static methods_:
-
-createSession ()
-destroySession ()
-isLogged ()
-user ID ()
-Username()
-userImage
-USEREMAIL
-createAlert ()
-hasAlert ()
-readType ()
-read the message ()
-
-### 2 / The call of Session methods
-
-Just call the necessary method from a **Controller** as follows:
-
-`Session::method();`
-
-where _method_ must be replaced by the method in question.
