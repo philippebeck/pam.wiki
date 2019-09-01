@@ -2,7 +2,7 @@
 
 ## [1 / FrontContoller](https://github.com/philippebeck/pam/blob/master/core/Controller/FrontController.php)
 
-> The **FrontController** is the *Router* of the application.
+> The **FrontController** is the *Router* of the application.  
 > The **FrontContoller constructor** launch the *4 first methods*, then you need to call the run method...
 
 Available methods :
@@ -14,7 +14,7 @@ Available methods :
 
 ## [2 / Controller](https://github.com/philippebeck/pam/blob/master/core/Controller/Controller.php)
 
-> The **Controller** must be inherited from *all controllers in the application*.
+> The **Controller** must be inherited from *all controllers in the application*.  
 > The **Controller** inherits from the *GlobalController*.
 
 Available properties :
@@ -29,7 +29,7 @@ Available methods :
 
 ## [3 / GlobalController](https://github.com/philippebeck/pam/blob/master/core/Controller/GlobalController.php)
 
-> The **GlobalController** is inherited from the *Controller*.
+> The **GlobalController** is inherited from the *Controller*.  
 > The **GlobalController constructor** injects *all Superglobals Controllers into the properties*.
 
 Available properties :
