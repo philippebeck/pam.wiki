@@ -59,6 +59,8 @@ Available properties :
 
 ### 4.1 / CookieController
 
+> The CookieController is inherited from the GlobalController through the Controller.
+
 Available methods :
 -  public function **createCookie**(*string $name, string $value = '', int $expire = 0*);
 -  public function **destroyCookie**(*string $name*);
@@ -70,11 +72,15 @@ Available methods :
 
 ### 4.2 / EnvController
 
+> The EnvController is inherited from the GlobalController through the Controller.
+
 Available methods :
 -  public function **getEnvArray**();
 -  public function **getEnvVar**(string $var);
 
 ### 4.3 / FilesController
+
+> The FilesController is inherited from the GlobalController through the Controller.
 
 Available methods :
 -  public function **getFilesArray**();
@@ -84,11 +90,15 @@ Available methods :
 
 ### 4.4 / GetController
 
+> The GetController is inherited from the GlobalController through the Controller.
+
 Available methods :
 -  public function **getGetArray**();
 -  public function **getGetVar**(string $var);
 
 ### 4.5 / PostController
+
+> The PostController is inherited from the GlobalController through the Controller.
 
 Available methods :
 -  public function **getPostArray**();
@@ -96,17 +106,23 @@ Available methods :
 
 ### 4.6 / RequestController
 
+> The RequestController is inherited from the GlobalController through the Controller.
+
 Available methods :
 -  public function **getRequestArray**();
 -  public function **getRequestVar**(string $var);
 
 ### 4.7 / ServerController
 
+> The ServerController is inherited from the GlobalController through the Controller.
+
 Available methods :
 -  public function **getServerArray**();
 -  public function **getServerVar**(string $var);
 
 ### 4.8 / SessionController
+
+> The SessionController is inherited from the GlobalController through the Controller.
 
 Available methods :
 -  public function **createSession**(*int $id, string $name, string $image, string $email*);
