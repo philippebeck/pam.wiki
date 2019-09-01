@@ -1,6 +1,17 @@
 # [Controller](https://github.com/philippebeck/pam/tree/master/core/Controller)
 
-## [1 / Controller](https://github.com/philippebeck/pam/blob/master/core/Controller/Controller.php)
+## [1 / FrontContoller](https://github.com/philippebeck/pam/blob/master/core/Controller/FrontController.php)
+
+> The **FrontController** is the *Router* of the application.
+
+Available methods :
+-  public function **setTemplate**();
+-  public function **parseUrl**();
+-  public function **setController**();
+-  public function **setAction**();
+-  public function **run**();
+
+## [2 / Controller](https://github.com/philippebeck/pam/blob/master/core/Controller/Controller.php)
 
 > The **Controller** must be inherited from *all controllers in the application*.
 
@@ -14,9 +25,11 @@ Available methods :
 -  public function **render**(*string $page, array $params = []*);
 -  All methods of the GlobalController by inheriting.
 
-## [2 / GlobalController](https://github.com/philippebeck/pam/blob/master/core/Controller/GlobalController.php)
+## [3 / GlobalController](https://github.com/philippebeck/pam/blob/master/core/Controller/GlobalController.php)
 
 > The **GlobalController** is inherited from the *Controller*.
+>
+> The **GlobalController constructor** injects *all Superglobals into the properties*.
 
 Available properties :
 -  protected **$cookie**; (*@var CookieController*)
@@ -27,17 +40,6 @@ Available properties :
 -  protected **$request**; (*@var RequestController*)
 -  protected **$server**; (*@var ServerController*)
 -  protected **$session**; (*@var SessionController*)
-
-## [3 / FrontContoller](https://github.com/philippebeck/pam/blob/master/core/Controller/FrontController.php)
-
-> The **FrontController** is the *Router* of the application.
-
-Available methods :
--  public function **setTemplate**();
--  public function **parseUrl**();
--  public function **setController**();
--  public function **setAction**();
--  public function **run**();
 
 ## 4 / The Superglobals Controllers
 
