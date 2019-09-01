@@ -1,4 +1,4 @@
-# Controllers
+# [Controller](https://github.com/philippebeck/pam/tree/master/core/Controller)
 
 ## [1 / Controller](https://github.com/philippebeck/pam/blob/master/core/Controller/Controller.php)
 
@@ -39,7 +39,7 @@ Available methods :
 -  public function **setAction**();
 -  public function **run**();
 
-## [4 / The Superglobals Controllers](https://github.com/philippebeck/pam/tree/master/core/Controller)
+## 4 / The Superglobals Controllers
 
 > The **Superglobals** are managed to *get all datas* & *set what it's necessary*.
 
