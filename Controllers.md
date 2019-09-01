@@ -41,7 +41,7 @@ Available methods :
 
 ## 4 / The Superglobals Controllers
 
-> The **Superglobals** are managed to get all datas & set what it's necessary.
+> The **Superglobals** are managed to *get all datas* & *set what it's necessary*.
 
 8 controllers manage Superglobals :
 -  *CookieController*
