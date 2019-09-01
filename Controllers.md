@@ -30,9 +30,18 @@ Available properties :
 
 ## 3 / FrontContoller
 
+> The **FrontController** is the *Router* of the application.
 
+Available methods :
+-  public function **setTemplate**();
+-  public function **parseUrl**();
+-  public function **setController**();
+-  public function **setAction**();
+-  public function **run**();
 
-## 4 / The Superglobal Controllers
+## 4 / The Superglobals Controllers
+
+> The **Superglobals** are managed to get all datas & set what it's necessary.
 
 8 controllers manage Superglobals :
 -  *CookieController*
