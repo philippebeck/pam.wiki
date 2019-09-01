@@ -1,1 +1,1 @@
-# Project
+# [Project](https://github.com/philippebeck/pam/tree/master/project)
