@@ -3,7 +3,7 @@
 ## [1 / FrontContoller](https://github.com/philippebeck/pam/blob/master/core/Controller/FrontController.php)
 
 > The **FrontController** is the *Router* of the application.  
-> The **FrontContoller constructor** launch the *4 first methods*, then you need to call the run method...
+> The **FrontContoller constructor** launch the *4 first methods*.
 
 Available methods :
 -  public function **setTemplate**();
