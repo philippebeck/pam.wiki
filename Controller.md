@@ -56,3 +56,62 @@ Available properties :
 -  *RequestController*
 -  *ServerController*
 -  *SessionController*
+
+### 4.1 / CookieController
+
+Available methods :
+-  public function **createCookie**(*string $name, string $value = '', int $expire = 0*);
+-  public function **destroyCookie**(*string $name*);
+-  public function **getCookieArray**();
+-  public function **getCookieVar**(*string $var*);
+-  public function **createAlert**(*string $message*);
+-  public function **hasAlert**();
+-  public function **readAlert**();
+
+### 4.2 / EnvController
+
+Available methods :
+-  public function **getEnvArray**();
+-  public function **getEnvVar**(string $var);
+
+### 4.3 / FilesController
+
+Available methods :
+-  public function **getFilesArray**();
+-  public function **getFileArray**();
+-  public function **getFileVar**(string $var);
+-  public function **uploadFile**(string $fileDir);
+
+### 4.4 / GetController
+
+Available methods :
+-  public function **getGetArray**();
+-  public function **getGetVar**(string $var);
+
+### 4.5 / PostController
+
+Available methods :
+-  public function **getPostArray**();
+-  public function **getPostVar**(string $var);
+
+### 4.6 / RequestController
+
+Available methods :
+-  public function **getRequestArray**();
+-  public function **getRequestVar**(string $var);
+
+### 4.7 / ServerController
+
+Available methods :
+-  public function **getServerArray**();
+-  public function **getServerVar**(string $var);
+
+### 4.8 / SessionController
+
+Available methods :
+-  public function **createSession**(*int $id, string $name, string $image, string $email*);
+-  public function **destroyDestroy**();
+-  public function **isLogged**();
+-  public function **getSessionArray**();
+-  public function **getUserArray**();
+-  public function **getUserVar**(string $var);
