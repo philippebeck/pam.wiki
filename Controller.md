@@ -56,7 +56,7 @@ Available properties :
 -  *ServerController*
 -  *SessionController*
 
-### 4.1 / CookieController
+### [4.1 / CookieController](https://github.com/philippebeck/pam/blob/master/core/Controller/CookieController.php)
 
 > The CookieController is inherited from the GlobalController through the Controller.
 
@@ -69,7 +69,7 @@ Available methods :
 -  public function **hasAlert**();
 -  public function **readAlert**();
 
-### 4.2 / EnvController
+### [4.2 / EnvController](https://github.com/philippebeck/pam/blob/master/core/Controller/EnvController.php)
 
 > The EnvController is inherited from the GlobalController through the Controller.
 
@@ -77,7 +77,7 @@ Available methods :
 -  public function **getEnvArray**();
 -  public function **getEnvVar**(string $var);
 
-### 4.3 / FilesController
+### [4.3 / FilesController](https://github.com/philippebeck/pam/blob/master/core/Controller/FilesController.php)
 
 > The FilesController is inherited from the GlobalController through the Controller.
 
@@ -87,7 +87,7 @@ Available methods :
 -  public function **getFileVar**(string $var);
 -  public function **uploadFile**(string $fileDir);
 
-### 4.4 / GetController
+### [4.4 / GetController](https://github.com/philippebeck/pam/blob/master/core/Controller/GetController.php)
 
 > The GetController is inherited from the GlobalController through the Controller.
 
@@ -95,7 +95,7 @@ Available methods :
 -  public function **getGetArray**();
 -  public function **getGetVar**(string $var);
 
-### 4.5 / PostController
+### [4.5 / PostController](https://github.com/philippebeck/pam/blob/master/core/Controller/PostController.php)
 
 > The PostController is inherited from the GlobalController through the Controller.
 
@@ -103,7 +103,7 @@ Available methods :
 -  public function **getPostArray**();
 -  public function **getPostVar**(string $var);
 
-### 4.6 / RequestController
+### [4.6 / RequestController](https://github.com/philippebeck/pam/blob/master/core/Controller/RequestController.php)
 
 > The RequestController is inherited from the GlobalController through the Controller.
 
@@ -111,7 +111,7 @@ Available methods :
 -  public function **getRequestArray**();
 -  public function **getRequestVar**(string $var);
 
-### 4.7 / ServerController
+### [4.7 / ServerController](https://github.com/philippebeck/pam/blob/master/core/Controller/ServerController.php)
 
 > The ServerController is inherited from the GlobalController through the Controller.
 
@@ -119,7 +119,7 @@ Available methods :
 -  public function **getServerArray**();
 -  public function **getServerVar**(string $var);
 
-### 4.8 / SessionController
+### [4.8 / SessionController](https://github.com/philippebeck/pam/blob/master/core/Controller/SessionController.php)
 
 > The SessionController is inherited from the GlobalController through the Controller.
 
