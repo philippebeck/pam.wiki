@@ -29,7 +29,7 @@ Available methods :
 
 > The **GlobalController** is inherited from the *Controller*.
 >
-> The **GlobalController constructor** injects *all Superglobals into the properties*.
+> The **GlobalController constructor** injects *all Superglobals Controllers into the properties*.
 
 Available properties :
 -  protected **$cookie**; (*@var CookieController*)
