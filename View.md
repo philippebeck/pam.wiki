@@ -1,1 +1,1 @@
-# View
+# [View](https://github.com/philippebeck/pam/tree/master/core/View)
