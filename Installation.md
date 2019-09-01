@@ -1,4 +1,4 @@
-# Installation
+# [Installation](https://github.com/philippebeck/pam/blob/master/README.md)
 
 How to install in 3 steps:
 -  `$ composer require pjs/pam`
