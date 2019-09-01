@@ -14,6 +14,8 @@ Available methods :
 ## [2 / Controller](https://github.com/philippebeck/pam/blob/master/core/Controller/Controller.php)
 
 > The **Controller** must be inherited from *all controllers in the application*.
+>
+> The **Controller** inherits from the *GlobalController*.
 
 Available properties :
 -  protected **$twig**; (*@var Environment*)
