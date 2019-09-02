@@ -25,7 +25,7 @@ Available methods :
 -  public function **url**(*string $page, array $params = []*);
 -  public function **redirect**(*string $page, array $params = []*);
 -  public function **render**(*string $page, array $params = []*);
--  All methods of the GlobalController by inheriting.
+-  All methods of the GlobalController by inheritance.
 
 ## [3 / GlobalController](https://github.com/philippebeck/pam/blob/master/core/Controller/GlobalController.php)
 
