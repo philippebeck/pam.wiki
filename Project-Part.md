@@ -2,6 +2,11 @@
 
 ## [1 / project root](https://github.com/philippebeck/pam/blob/master/project)
 
+Available folders :
+-  config  
+-  public  
+-  src
+
 Available files :
 -  .gitignore  
 -  composer.json
