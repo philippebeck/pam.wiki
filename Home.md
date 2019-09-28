@@ -4,6 +4,6 @@
 
 **Model** prepared all queries to *prevent SQL injections* & propose all *CRUD actions* without complexity.
 
-**Controller** give access to *all Superglobals* & to *Twig*.
-
 **View** provides useful methods to *Views*, especially for *Cookies & Sessions*.
+
+**Controller** give access to *all Superglobals* & to *Twig*.
