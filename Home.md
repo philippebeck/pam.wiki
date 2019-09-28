@@ -2,9 +2,7 @@
 
 **Pam** is built according to an *MVC architecture*: Model - View - Controller.
 
-**Pam Database** prepared all queries to *prevent SQL injections*.
-
-**Pam Model** propose all *CRUD actions* without complexity.
+**Pam Model** prepared all queries to *prevent SQL injections* & propose all *CRUD actions* without complexity.
 
 **Pam Controller** give access to *all Superglobals* & to *Twig*.
 
