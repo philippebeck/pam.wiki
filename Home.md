@@ -9,5 +9,3 @@
 **Pam Controller** give access to *all Superglobals* & to *Twig*.
 
 **Pam View** provides useful methods to *Views*, especially for *Cookies & Sessions*.
-
-**Pam Project** is a *structure to begin app* development...
