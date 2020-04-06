@@ -6,4 +6,4 @@
 
 **View** provides useful methods to *Views*, especially for *Sessions*.
 
-**Controller** give access to *all Superglobals*, to *SwiftMailer* & to *Twig*.
+**Controller** give access to *all Superglobals*, *SwiftMailer* & *Twig*.
